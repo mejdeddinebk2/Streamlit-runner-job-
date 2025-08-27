@@ -1,0 +1,30 @@
+{
+  "max_concurrency": 2,
+  "jobs": {
+    "job1.py": {
+      "title": "Job 1 - Sauvegarde",
+      "enabled": true,
+      "every": 1,
+      "unit": "minutes"
+    },
+    "job2.py": {
+      "title": "Job 2 - Change Detection",
+      "enabled": true,
+      "every": 1,
+      "unit": "minutes"
+    },
+    "job3.py": {
+      "title": "Job 3 - KPI Analysis",
+      "enabled": true,
+      "every": 1,
+      "unit": "minutes"
+    },
+    "job4.py": {
+      "title": "Job 4 - Data Filtering",
+      "enabled": true,
+      "every": 1,
+      "unit": "minutes"
+    }
+  },
+  "kickoff_on_start": false
+}

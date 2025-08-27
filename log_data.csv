@@ -1,0 +1,207 @@
+Job,Time,Description,Value
+Job 1,2025-08-11 19:26:13,Runs every 1 hour,10
+Job 2,2025-08-11 19:26:13,Runs every 4 hours,20
+Job 3,2025-08-11 19:26:13,Runs every 2 hours,15
+Job 4,2025-08-11 19:26:13,Runs every 4 hours (task B),25
+Job 2 - Change Detection,2025-08-26 14:54:48,"Change detected flag (1=yes,0=no)",0
+Job 1 - Sauvegarde,2025-08-26 14:54:48,Backups count,0
+Job 4 - Data Filtering,2025-08-26 14:54:49,Filtered rows,0
+Job 3 - KPI Analysis,2025-08-26 14:54:49,Mean of 'Value',11.6667
+Job 1 - Sauvegarde,2025-08-26 15:00:29,Backups count,0
+Job 2 - Change Detection,2025-08-26 15:00:29,"Change detected flag (1=yes,0=no)",0
+Job 2 - Change Detection,2025-08-26 15:00:29,"Change detected flag (1=yes,0=no)",0
+Job 1 - Sauvegarde,2025-08-26 15:00:29,Backups count,0
+Job 2 - Change Detection,2025-08-26 15:00:30,"Change detected flag (1=yes,0=no)",0
+Job 1 - Sauvegarde,2025-08-26 15:00:30,Backups count,0
+Job 2 - Change Detection,2025-08-26 15:00:30,"Change detected flag (1=yes,0=no)",0
+Job 1 - Sauvegarde,2025-08-26 15:00:30,Backups count,0
+Job 4 - Data Filtering,2025-08-26 15:00:30,Filtered rows,0
+Job 3 - KPI Analysis,2025-08-26 15:00:30,Mean of 'Value',4.8039
+Job 4 - Data Filtering,2025-08-26 15:00:31,Filtered rows,0
+Job 3 - KPI Analysis,2025-08-26 15:00:31,Mean of 'Value',4.8039
+Job 1 - Sauvegarde,2025-08-26 15:20:29,Backups count,0
+Job 1 - Sauvegarde,2025-08-26 15:20:29,Backups count,0
+Job 1 - Sauvegarde,2025-08-26 15:20:29,Backups count,0
+Job 2 - Change Detection,2025-08-26 15:20:30,"Change detected flag (1=yes,0=no)",0
+Job 2 - Change Detection,2025-08-26 15:20:30,"Change detected flag (1=yes,0=no)",0
+Job 2 - Change Detection,2025-08-26 15:20:30,"Change detected flag (1=yes,0=no)",0
+Job 3 - KPI Analysis,2025-08-26 15:20:31,Mean of 'Value',3.5106
+Job 3 - KPI Analysis,2025-08-26 15:20:31,Mean of 'Value',3.5106
+Job 3 - KPI Analysis,2025-08-26 15:20:31,Mean of 'Value',3.5106
+Job 4 - Data Filtering,2025-08-26 15:20:31,Filtered rows,0
+Job 4 - Data Filtering,2025-08-26 15:20:31,Filtered rows,0
+Job 4 - Data Filtering,2025-08-26 15:20:31,Filtered rows,0
+Job 1 - Sauvegarde,2025-08-26 15:40:31,Backups count,0
+Job 1 - Sauvegarde,2025-08-26 15:40:31,Backups count,0
+Job 1 - Sauvegarde,2025-08-26 15:40:31,Backups count,0
+Job 2 - Change Detection,2025-08-26 15:40:32,"Change detected flag (1=yes,0=no)",0
+Job 2 - Change Detection,2025-08-26 15:40:32,"Change detected flag (1=yes,0=no)",0
+Job 2 - Change Detection,2025-08-26 15:40:32,"Change detected flag (1=yes,0=no)",0
+Job 3 - KPI Analysis,2025-08-26 15:40:33,Mean of 'Value',2.6791
+Job 3 - KPI Analysis,2025-08-26 15:40:33,Mean of 'Value',2.6791
+Job 3 - KPI Analysis,2025-08-26 15:40:33,Mean of 'Value',2.6791
+Job 4 - Data Filtering,2025-08-26 15:40:33,Filtered rows,0
+Job 4 - Data Filtering,2025-08-26 15:40:33,Filtered rows,0
+Job 4 - Data Filtering,2025-08-26 15:40:33,Filtered rows,0
+Job 1 - Urea US Gulf,2025-08-26 16:24:11,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Urea US Gulf,2025-08-26 16:35:21,urea-granular-fob-us-gulf last settlement,412.5
+Job 2 - Urea Brazil,2025-08-26 16:35:21,urea-granular-cfr-brazil last settlement,455.0
+Job 2 - Urea Brazil,2025-08-26 16:35:25,urea-granular-cfr-brazil last settlement,455.0
+Job 1 - Urea US Gulf,2025-08-26 16:35:25,urea-granular-fob-us-gulf last settlement,412.5
+Job 4 - Brent Crude,2025-08-26 16:35:26,brent-crude-oil last settlement,68.58
+Job 3 - Natural Gas,2025-08-26 16:35:26,natural-gas last settlement,3.609
+Job 4 - Brent Crude,2025-08-26 16:35:30,brent-crude-oil last settlement,68.58
+Job 3 - Natural Gas,2025-08-26 16:35:31,natural-gas last settlement,3.609
+Job 1 - Urea US Gulf,2025-08-26 16:51:16,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Urea US Gulf,2025-08-26 16:52:58,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 16:55:18,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 16:55:18,urea-granular-fob-us-gulf last settlement,412.5
+Job 2 - Change Detection,2025-08-26 16:55:23,urea-granular-cfr-brazil last settlement,455.0
+Job 2 - Change Detection,2025-08-26 16:55:24,urea-granular-cfr-brazil last settlement,455.0
+Job 3 - KPI Analysis,2025-08-26 16:55:28,natural-gas last settlement,3.609
+Job 3 - KPI Analysis,2025-08-26 16:55:29,natural-gas last settlement,3.609
+Job 4 - Data Filtering,2025-08-26 16:55:42,brent-crude-oil last settlement,68.58
+Job 4 - Data Filtering,2025-08-26 16:55:45,brent-crude-oil last settlement,68.58
+Job 1 - Sauvegarde,2025-08-26 16:55:47,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 16:55:49,urea-granular-fob-us-gulf last settlement,412.5
+Job 2 - Change Detection,2025-08-26 16:55:50,urea-granular-cfr-brazil last settlement,455.0
+Job 2 - Change Detection,2025-08-26 16:55:52,urea-granular-cfr-brazil last settlement,455.0
+Job 3 - KPI Analysis,2025-08-26 16:55:54,natural-gas last settlement,3.609
+Job 3 - KPI Analysis,2025-08-26 16:55:56,natural-gas last settlement,3.609
+Job 4 - Data Filtering,2025-08-26 16:55:58,brent-crude-oil last settlement,68.58
+Job 4 - Data Filtering,2025-08-26 16:56:00,brent-crude-oil last settlement,68.58
+Job 3 - Natural Gas,2025-08-26 17:12:38,natural-gas last settlement,3.609
+Job 1 - Sauvegarde,2025-08-26 17:15:53,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 17:15:54,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 17:15:57,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 17:15:58,urea-granular-fob-us-gulf last settlement,412.5
+Job 2 - Change Detection,2025-08-26 17:16:02,urea-granular-cfr-brazil last settlement,455.0
+Job 2 - Change Detection,2025-08-26 17:16:03,urea-granular-cfr-brazil last settlement,455.0
+Job 2 - Change Detection,2025-08-26 17:16:06,urea-granular-cfr-brazil last settlement,455.0
+Job 2 - Change Detection,2025-08-26 17:16:07,urea-granular-cfr-brazil last settlement,455.0
+Job 3 - KPI Analysis,2025-08-26 17:16:10,natural-gas last settlement,3.609
+Job 3 - KPI Analysis,2025-08-26 17:16:11,natural-gas last settlement,3.609
+Job 3 - KPI Analysis,2025-08-26 17:16:14,natural-gas last settlement,3.609
+Job 3 - KPI Analysis,2025-08-26 17:16:16,natural-gas last settlement,3.609
+Job 4 - Data Filtering,2025-08-26 17:16:20,brent-crude-oil last settlement,68.58
+Job 4 - Data Filtering,2025-08-26 17:16:20,brent-crude-oil last settlement,68.58
+Job 4 - Data Filtering,2025-08-26 17:16:24,brent-crude-oil last settlement,68.58
+Job 4 - Data Filtering,2025-08-26 17:16:24,brent-crude-oil last settlement,68.58
+Job 1 - Urea US Gulf,2025-08-26 17:20:06,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 17:20:26,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 17:20:26,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 17:20:30,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 17:20:30,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 17:20:34,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 17:21:29,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 17:21:29,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 17:21:33,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 17:21:33,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 17:21:37,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 17:21:37,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 17:22:42,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 17:22:42,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 17:22:46,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 17:22:46,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 17:22:50,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 17:22:51,urea-granular-fob-us-gulf last settlement,412.5
+Job 2 - Change Detection,2025-08-26 22:58:48,urea-granular-cfr-brazil last settlement,455.0
+Job 2 - Change Detection,2025-08-26 22:58:48,urea-granular-cfr-brazil last settlement,455.0
+Job 3 - KPI Analysis,2025-08-26 22:58:53,natural-gas last settlement,3.609
+Job 3 - KPI Analysis,2025-08-26 22:58:53,natural-gas last settlement,3.609
+Job 4 - Data Filtering,2025-08-26 22:58:57,brent-crude-oil last settlement,68.58
+Job 4 - Data Filtering,2025-08-26 22:58:57,brent-crude-oil last settlement,68.58
+Job 1 - Sauvegarde,2025-08-26 22:59:01,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 22:59:02,urea-granular-fob-us-gulf last settlement,412.5
+Job 2 - Change Detection,2025-08-26 22:59:06,urea-granular-cfr-brazil last settlement,455.0
+Job 2 - Change Detection,2025-08-26 22:59:06,urea-granular-cfr-brazil last settlement,455.0
+Job 3 - KPI Analysis,2025-08-26 22:59:11,natural-gas last settlement,3.609
+Job 3 - KPI Analysis,2025-08-26 22:59:11,natural-gas last settlement,3.609
+Job 4 - Data Filtering,2025-08-26 22:59:15,brent-crude-oil last settlement,68.58
+Job 4 - Data Filtering,2025-08-26 22:59:15,brent-crude-oil last settlement,68.58
+Job 1 - Sauvegarde,2025-08-26 22:59:19,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 22:59:20,urea-granular-fob-us-gulf last settlement,412.5
+Job 2 - Change Detection,2025-08-26 22:59:24,urea-granular-cfr-brazil last settlement,455.0
+Job 2 - Change Detection,2025-08-26 22:59:24,urea-granular-cfr-brazil last settlement,455.0
+Job 3 - KPI Analysis,2025-08-26 22:59:28,natural-gas last settlement,3.609
+Job 3 - KPI Analysis,2025-08-26 22:59:29,natural-gas last settlement,3.609
+Job 4 - Data Filtering,2025-08-26 22:59:32,brent-crude-oil last settlement,68.58
+Job 4 - Data Filtering,2025-08-26 22:59:34,brent-crude-oil last settlement,68.58
+Job 1 - Sauvegarde,2025-08-26 23:00:24,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:00:24,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:00:28,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:00:28,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:00:32,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:00:32,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:01:36,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:01:36,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:01:41,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:01:41,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:01:47,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:01:49,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:02:53,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:02:53,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:02:57,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:02:58,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:03:01,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:03:02,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:04:06,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:04:07,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:04:11,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:04:11,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:04:15,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:04:15,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:05:23,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:05:23,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:05:28,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:05:28,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:05:33,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:05:34,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:06:38,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:06:38,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:06:42,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:06:43,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:06:46,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:06:47,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:07:52,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:07:52,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:07:56,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:07:56,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:08:00,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:08:00,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:09:08,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:09:10,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:09:12,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:09:14,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:09:17,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:09:19,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:10:23,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:10:23,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:10:28,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:10:28,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:10:32,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:10:33,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:11:37,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:11:37,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:11:42,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:11:42,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:11:47,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:11:47,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:12:52,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:12:52,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:12:56,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:12:57,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:13:00,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:13:00,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:14:05,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:14:05,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:14:09,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:14:09,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:14:13,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:14:13,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:15:18,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:15:19,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:15:23,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:15:23,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:15:26,urea-granular-fob-us-gulf last settlement,412.5
+Job 1 - Sauvegarde,2025-08-26 23:15:27,urea-granular-fob-us-gulf last settlement,412.5
